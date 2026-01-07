@@ -1,7 +1,7 @@
 # Archivo Dockerfile para el backend (Django)
 
 # Usar una imagen base de Python
-FROM python:3.9-slim-buster
+FROM python:3.9-slim-bullseye
 
 # Establecer variables de entorno
 ENV PYTHONDONTWRITEBYTECODE 1
